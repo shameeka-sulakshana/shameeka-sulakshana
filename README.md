@@ -12,14 +12,12 @@
 
 #### Simulation & Domain Tools
 - **Currently Exploring:** ASE, Kwant, NanoTCAD pyViDES
-<!-- Move tools to a "Using" line once you have built and pushed code with them -->
 
 #### Workflow & Environment
 - Linux, Git, VS Code, Jupyter Notebook, LaTeX
 
 #### Projects
 - **2D TMD FET Modeling** — Self-directed study and simulation workflow for 2D semiconductor devices *(In Progress)*
-<!-- Add links to GitHub repositories as you publish them -->
 
 #### Connect
 - **Email:** shameekasulakshanag@gmail.com
